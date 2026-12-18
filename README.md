@@ -1,5 +1,7 @@
 ![OSPO compliance](https://raw.githubusercontent.com/National-Digital-Twin/ndt-overwatch/sync/governance-badges/repositories/LISA/ospo-compliance.svg) ![Days since last commit to develop branch](https://raw.githubusercontent.com/National-Digital-Twin/ndt-overwatch/sync/governance-badges/repositories/LISA/develop-activity.svg) ![Last checked](https://raw.githubusercontent.com/National-Digital-Twin/ndt-overwatch/sync/governance-badges/repositories/LISA/last-checked.svg)
 
+[![SonarQube Cloud](https://sonarcloud.io/images/project_badges/sonarcloud-light.svg)](https://sonarcloud.io/summary/new_code?id=National-Digital-Twin_LISA)
+
 # README  
 
 **Repository:** `LISA`  
